@@ -1,0 +1,12 @@
+[package]
+name = "jinx"
+authors = ["Dumitru Stama"]
+version = "0.8.0"
+edition = "2021"
+description = "Console hex editor with vim/helix shortcuts"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+crossterm = "0.28"
+arboard = "3"
